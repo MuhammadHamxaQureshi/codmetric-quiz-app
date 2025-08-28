@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Quiz | Codmetric Task</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>Quiz Application</h1>
+      <div class="meta">
+        <div class="progress">
+          <div class="progress__bar" id="progressBar"></div>
+        </div>
+        <span id="counter">Q1 / 6</span>
+      </div>
+    </header>
+
+    <section class="card" id="quizCard">
+      <h2 id="questionText"></h2>
+      <div class="options" id="options"></div>
+
+      <div class="feedback" id="feedback" aria-live="polite"></div>
+
+      <div class="controls">
+        <button id="nextBtn" class="btn" disabled>Next</button>
+        <button id="restartBtn" class="btn btn--ghost" style="display:none">Restart</button>
+      </div>
+    </section>
+
+    <section class="card result" id="resultCard" style="display:none">
+      <h2>Results</h2>
+      <p class="scoreline"><span id="scoreGot">0</span> / <span id="scoreTotal">0</span></p>
+      <p id="remark"></p>
+      <div class="review" id="reviewList"></div>
+      <button class="btn" id="playAgainBtn">Play Again</button>
+    </section>
+
+    <footer class="app__footer">
+      <small>Built for Codmetric – Level 1 Task 3</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
